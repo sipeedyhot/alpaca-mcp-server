@@ -625,3 +625,9 @@ GitHub Pull requests: [https://github.com/alpacahq/alpaca-mcp-server/pulls](http
 ### MCP Registry Metadata
 
 mcp-name: io.github.alpacahq/alpaca-mcp-server
+
+
+## ✨ Have fun!
+This is a spare-time hobby project.
+No SLA, maintenance happens on free time.
+⭐ Star if you like it!
